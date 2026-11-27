@@ -2,10 +2,10 @@
 /* 1. VARIABLES GLOBALES */
 /* ==================================== */
 :root {
-    --color-primario: #c57b47;
-    --color-secundario: #f1cb99;
+    --color-primario: #c54747;
+    --color-secundario: #f19999;
     --color-texto-cabecera: white;
-    --color-texto-principal: #333;
+    --color-texto-principal: #ffffff;
     --color-fondo-seccion: white;
     --font-heading: 'Georgia', serif;
 
@@ -19,34 +19,17 @@
 body {
     /* Múltiples fondos para el patrón sutil y el degradado base */
     background-image:
-        repeating-linear-gradient(
-            -45deg,
-            /* Diagonal */
-            rgba(255, 255, 255, 0.05) 0px,
-            /* Línea blanca muy transparente */
-            rgba(255, 255, 255, 0.05) 1px,
-            transparent 1px,
-            transparent 15px
-            /* Espacio transparente */
-        ),
-        linear-gradient(
-            to bottom,
-            var(--color-secundario),
-            var(--color-primario)
-        );
+    linear-gradient(
+        rgba(0, 0, 0, 0.668),
+        rgba(0, 0, 0, 0.25)
+    ),
+    url("imagenes/bros.jpg");
 
-    background-attachment: fixed;
-    background-size: cover;
-
-    font-family: 'Arial', sans-serif;
-    color: var(--color-texto-principal);
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-
-    /* Aplicar la transición al body para un cambio suave */
-    transition: all var(--transition-speed) ease-in-out;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-color: #000000;
 }
 
 h1 {
@@ -401,19 +384,34 @@ footer {
 /* ==================================== */
 /* 10. MODO NEÓN (TRANSFORMACIÓN COMPLETA) */
 /* ==================================== */
+
 .neon-mode {
-    /* 10A. Fondo */
+    /* 10A. Colores del modo neón */
     --color-primario: #00f0f0;
-    /* CIAN */
     --color-secundario: #f000f0;
-    /* MAGENTA */
     --color-texto-principal: #ffffff;
 
-    /* Desactivamos el patrón sutil y aplicamos fondo oscuro */
-    background-image: none !important;
+    /* Imagen de fondo con capa oscura */
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("imagenes/astafond.jpg") !important;
+
+    /* Configuración del fondo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* Color de respaldo */
     background-color: #111111;
+
+    /* Efecto neón */
     box-shadow: 0 0 50px var(--color-primario);
 }
+
 
 /* 10B. Títulos y Texto */
 .neon-mode h1,
